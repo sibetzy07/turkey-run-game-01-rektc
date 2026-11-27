@@ -1,0 +1,36 @@
+/* Gobble Run page chrome: the game itself is drawn on canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #241608;
+  overflow: hidden;
+}
+
+#stage {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+#game {
+  display: block;
+  max-width: 100vw;
+  max-height: 100vh;
+  background: #f7c873;
+  cursor: pointer;
+  touch-action: none;
+}
+
+#fallback {
+  display: none;
+  position: absolute;
+  bottom: 8px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #f3e2b8;
+  font: 14px/1.4 Georgia, serif;
+}
