@@ -1,3 +1,9 @@
+[![make.fun · turkey-run-game-01](https://make.fun/badge/turkey-run-game-01.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![rank](https://make.fun/badge/turkey-run-game-01/sibetzy07/turkey-run-game-01-rektc/rank.svg)](https://make.fun/bounty/turkey-run-game-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+[![reward](https://make.fun/badge/turkey-run-game-01/sibetzy07/turkey-run-game-01-rektc/reward.svg)](https://make.fun/bounty/turkey-run-game-01?utm_source=github&utm_medium=readme&utm_campaign=turkey-run-game-01)
+
+Play the bounty: https://make.fun/bounty/turkey-run-game-01
+
 # Gobble Run — A Turkey's Great Escape
 
 A complete, original 2D canvas turkey escape game. Thanksgiving is coming:
